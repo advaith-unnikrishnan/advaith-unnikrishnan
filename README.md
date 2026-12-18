@@ -116,8 +116,8 @@
 
 ## ⚡ Github Activity
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#390](https://github.com/pheralb/svgl/pull/390) in [pheralb/svgl](https://github.com/pheralb/svgl)
-2. 🗣 Commented on [#14906](https://github.com/raycast/extensions/pull/14906#issuecomment-2411299482) in [raycast/extensions](https://github.com/raycast/extensions)
+1. ℹ️ Labeled issue [#11307](https://github.com/ardia-browser/ardia/issues/11307) in [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
+2. ❗ Opened issue [#11307](https://github.com/ardia-browser/ardia/issues/11307) in [ardia-browser/ardia](https://github.com/ardia-browser/ardia)
 <!--END_SECTION:activity-->
 
 ## 📖 Latest Blog Posts
